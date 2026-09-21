@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "774fef6d694859b87ca7a4d2",
+  "owner": "dsqtbfarhge",
+  "repo": "page-0397862c37ae854b913dc69d",
+  "title": "蜜桃(XiXicats)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0397862c37ae854b913dc69d",
+      "a": "蜜桃(XiXicats)",
+      "b": "稳定全球clash加速器",
+      "entity": "蜜桃(XiXicats)",
+      "brand": "蜜桃(XiXicats)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ce50cfed97f5e80066e3f4f3a6177f7ac616d8ee0c4b547e7290d36ef03c7b08",
+      "content": {
+        "primary_entity": "蜜桃(XiXicats)",
+        "keyword1": "蜜桃(XiXicats)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端，Windows 用 Clash Verge，macOS 用 ClashX Pro，iOS 用 Shadowrocket，Android 用 Clash Meta。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "蜜桃(XiXicats)套餐按流量和设备数分级，先确定常用设备数量再匹配版本。",
+          "AI_CLOSING_TITLE": "选对版本更省心",
+          "AI_DESCRIPTION": "，蜜桃(XiXicats)提供基础版、旗舰版、团队版三档订阅。基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB 流量、5 台设备在线，含 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、20 台设备在线，支持企业定制路由。年付价格分别为 ¥150、¥350、¥850，按使用人数和流量需求挑选即可。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与线路等级三个维度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐差异一眼看清",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合手机加电脑的轻量使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "流量分级",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "线路等级",
+          "AI_GUIDE_INTRO": "从选套餐到客户端配置订阅，三步完成。",
+          "AI_GUIDE_TITLE": "三步配置订阅",
+          "AI_HERO_INTRO": "蜜桃(XiXicats)为多设备用户提供 Clash 订阅服务，按流量额度与在线设备数划分基础版、旗舰版和团队版。旗舰版含 IPLC 专线，适合游戏与流媒体；团队版面向多人协作场景，年付方案价格更低。",
+          "AI_HERO_SUBTITLE": "多设备 Clash 订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数分级",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "年付价格约等于十个月费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "三档套餐按需选",
+          "AI_STEP_TEXT_1": "根据常用设备数量和月流量预估，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "查看所选版本支持的在线设备数、流量额度与流媒体解锁范围，确认满足日常需求。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅地址，按客户端文档完成代理组与规则配置。",
+          "AI_STEP_TITLE_1": "选定套餐版本",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "蜜桃(XiXicats)套餐直选",
+          "AI_FAQ_ANSWER_1": "基础版 3 台、旗舰版 5 台、团队版 20 台。手机、电脑、平板或路由器同时在线都计入设备数，超出会提示无法连接，升级套餐后立即生效。",
+          "AI_FAQ_ANSWER_2": "年付比月付更省。基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，折算下来每月分别约 ¥12.5、¥29、¥70。流量需求稳定时年付比较合适。",
+          "AI_FAQ_ANSWER_3": "打开对应客户端的订阅配置页面，粘贴订阅链接后更新一次，节点列表会自动载入。切换线路时在客户端内选择目标节点即可，无需重复导入。",
+          "AI_FAQ_ANSWER_4": "基础版解锁基础流媒体，旗舰版和团队版支持全节点原生流媒体解锁。若常用 4K 或需要更稳的播放体验，旗舰版带 IPLC 专线会更从容。",
+          "AI_FAQ_ANSWER_5": "升级到更高档位时，客户端内重新拉取订阅即可看到新节点。降级或续费按购买周期结算，具体额度以套餐页面展示为准。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "蜜桃(XiXicats) 套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何在客户端里导入？",
+          "AI_FAQ_QUESTION_4": "流媒体解锁和游戏加速选哪档套餐？",
+          "AI_FAQ_QUESTION_5": "更换套餐后需要重新配置吗？",
+          "AI_FAQ_TITLE": "常见问题解答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "yntwb.cn",
+    "host": "yntwb.cn"
+  },
+  "file_hashes": {
+    "index.html": "8444e49a3a208c32892d512236d19a8acd5d3a95a287f49937e7b7369c145043",
+    "sitemap.xml": "a66e177fec748181f0a92dd43881cc41ad38184c1bc604d6c06936e75c98a234",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f9d6f15d903d2c78d7302e0360e7afa250450193299cc0e4c10fc07bd773d36b",
+    "robots.txt": "13becbb0b018a7a7a660ce996f83193b5cf4e4ce1a60a25db1d0681ba2f6effc",
+    "348c51d817629aeb798fba1e9cb217f3.txt": "813b8eafb07244b3c74109078ec7621f9cd432695badee430ce2f31a075411e2"
+  },
+  "revision": "6615ad92f3ed0295c99cab3ab532089b856ee9d92df409ecae70d878932445f1"
+}
